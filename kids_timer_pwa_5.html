@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>こどもタイマー</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="こどもタイマー">
+<meta name="theme-color" content="#D4537E">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Hiragino Maru Gothic ProN', 'Hiragino Sans', sans-serif; background: #FFF0F5; min-height: 100vh; display: flex; align-items: flex-start; justify-content: center; padding: 1.5rem 1rem; }
+.app { width: 100%; max-width: 480px; }
+.title { text-align: center; font-size: 24px; font-weight: 700; color: #993556; margin-bottom: 1.5rem; }
+.event-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 1.5rem; }
+.event-btn { border: 2px solid #F4C0D1; border-radius: 16px; padding: 14px 8px 10px; background: #fff; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 6px; transition: all 0.15s; }
+.event-btn:hover { background: #FBEAF0; }
+.event-btn.selected { border-color: #D4537E; background: #FBEAF0; }
+.event-icon { font-size: 36px; line-height: 1; }
+.event-label { font-size: 13px; font-weight: 700; color: #333; text-align: center; line-height: 1.3; }
+.custom-row { display: flex; align-items: center; gap: 8px; margin-bottom: 1.5rem; }
+.custom-input { flex: 1; border: 1.5px solid #F4C0D1; border-radius: 12px; padding: 10px 14px; font-size: 15px; background: #fff; color: #333; outline: none; font-family: inherit; }
+.custom-input:focus { border-color: #D4537E; }
+.custom-add { border: 1.5px solid #D4537E; background: #FBEAF0; color: #993556; border-radius: 12px; padding: 10px 16px; font-size: 14px; font-weight: 700; cursor: pointer; white-space: nowrap; font-family: inherit; }
+.custom-add:hover { background: #F4C0D1; }
+.time-label { font-size: 14px; color: #888; margin-bottom: 10px; text-align: center; }
+.time-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 1.5rem; }
+.time-btn { border: 1.5px solid #F4C0D1; border-radius: 12px; padding: 12px 4px; background: #fff; cursor: pointer; font-size: 15px; font-weight: 700; color: #333; transition: all 0.15s; font-family: inherit; }
+.time-btn:hover { background: #E1F5EE; }
+.time-btn.selected { border-color: #1D9E75; background: #E1F5EE; color: #0F6E56; }
+.start-btn { width: 100%; padding: 18px; border: none; border-radius: 16px; font-size: 20px; font-weight: 700; cursor: pointer; background: #D4537E; color: #fff; transition: all 0.15s; margin-bottom: 1.5rem; font-family: inherit; }
+.start-btn:hover { background: #993556; }
+.start-btn:disabled { background: #ddd; color: #aaa; cursor: default; }
+.timer-display { display: none; flex-direction: column; align-items: center; gap: 12px; }
+.timer-display.active { display: flex; }
+.timer-event-label { font-size: 20px; font-weight: 700; color: #993556; }
+.timer-circle-wrap { position: relative; width: 240px; height: 240px; }
+.timer-circle-wrap svg { transform: rotate(-90deg); }
+.timer-number { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; }
+.timer-min { font-size: 58px; font-weight: 700; color: #333; line-height: 1; }
+.timer-sec-row { font-size: 18px; color: #888; }
+.timer-emoji { font-size: 48px; margin-top: 4px; transition: transform 0.2s; }
+.timer-actions { display: flex; gap: 12px; }
+.timer-pause { border: 1.5px solid #ddd; background: #fff; color: #333; border-radius: 12px; padding: 12px 28px; font-size: 15px; font-weight: 700; cursor: pointer; font-family: inherit; }
+.timer-pause:hover { background: #f5f5f5; }
+.timer-stop { border: 1.5px solid #D85A30; background: #FAECE7; color: #993C1D; border-radius: 12px; padding: 12px 28px; font-size: 15px; font-weight: 700; cursor: pointer; font-family: inherit; }
+.timer-stop:hover { background: #F5C4B3; }
+.finish-display { display: none; flex-direction: column; align-items: center; gap: 16px; text-align: center; padding: 2rem 0; }
+.finish-display.active { display: flex; }
+.finish-emoji { font-size: 80px; }
+.finish-msg { font-size: 26px; font-weight: 700; color: #993556; }
+.finish-sub { font-size: 16px; color: #888; }
+.finish-again { border: none; background: #D4537E; color: #fff; border-radius: 14px; padding: 16px 40px; font-size: 18px; font-weight: 700; cursor: pointer; font-family: inherit; }
+.finish-again:hover { background: #993556; }
+</style>
+</head>
+<body>
+<div class="app">
+  <div id="setup-screen">
+    <p class="title">⏰ なにをするの？</p>
+
+    <div class="event-grid" id="event-grid">
+      <button class="event-btn" data-label="おふろ" onclick="selectEvent(this)">
+        <span class="event-icon">🛁</span>
+        <span class="event-label">おふろ</span>
+      </button>
+      <button class="event-btn" data-label="ごはん" onclick="selectEvent(this)">
+        <span class="event-icon">🍚</span>
+        <span class="event-label">ごはん</span>
+      </button>
+      <button class="event-btn" data-label="ねる" onclick="selectEvent(this)">
+        <span class="event-icon">🌙</span>
+        <span class="event-label">ねる</span>
+      </button>
+      <button class="event-btn" data-label="おきがえ" onclick="selectEvent(this)">
+        <span class="event-icon">👕</span>
+        <span class="event-label">おきがえ</span>
+      </button>
+      <button class="event-btn" data-label="はみがき" onclick="selectEvent(this)">
+        <span class="event-icon">🦷</span>
+        <span class="event-label">はみがき</span>
+      </button>
+      <button class="event-btn" data-label="しゅっぱつ" onclick="selectEvent(this)">
+        <span class="event-icon">🚪</span>
+        <span class="event-label">しゅっぱつ</span>
+      </button>
+    </div>
+
+    <div class="custom-row">
+      <input class="custom-input" id="custom-event" type="text" placeholder="じぶんでかく（例：おやつ）" maxlength="12" />
+      <button class="custom-add" onclick="addCustom()">➕ ついか</button>
+    </div>
+
+    <p class="time-label">⏱ なんぷん？</p>
+    <div class="time-grid">
+      <button class="time-btn" data-min="3" onclick="selectTime(this)">3ぷん</button>
+      <button class="time-btn" data-min="5" onclick="selectTime(this)">5ぷん</button>
+      <button class="time-btn" data-min="10" onclick="selectTime(this)">10ぷん</button>
+      <button class="time-btn" data-min="15" onclick="selectTime(this)">15ぷん</button>
+      <button class="time-btn" data-min="20" onclick="selectTime(this)">20ぷん</button>
+      <button class="time-btn" data-min="30" onclick="selectTime(this)">30ぷん</button>
+    </div>
+
+    <button class="start-btn" id="start-btn" onclick="startTimer()" disabled>スタート！🚀</button>
+  </div>
+
+  <div class="timer-display" id="timer-display">
+    <p class="timer-event-label" id="timer-event-label"></p>
+    <div class="timer-circle-wrap">
+      <svg width="240" height="240" viewBox="0 0 240 240">
+        <circle cx="120" cy="120" r="104" fill="none" stroke="#F4C0D1" stroke-width="14"/>
+        <circle id="progress-ring" cx="120" cy="120" r="104" fill="none" stroke="#D4537E" stroke-width="14"
+          stroke-linecap="round" stroke-dasharray="654" stroke-dashoffset="0"/>
+      </svg>
+      <div class="timer-number">
+        <div class="timer-min" id="timer-min">00</div>
+        <div class="timer-sec-row">ふん <span id="timer-sec">00</span>びょう</div>
+      </div>
+    </div>
+    <div class="timer-emoji" id="timer-emoji">🌸</div>
+    <div class="timer-actions">
+      <button class="timer-pause" id="pause-btn" onclick="togglePause()">⏸ とめる</button>
+      <button class="timer-stop" onclick="stopTimer()">🏳 やめる</button>
+    </div>
+  </div>
+
+  <div class="finish-display" id="finish-display">
+    <div class="finish-emoji" id="finish-emoji">🎉</div>
+    <div class="finish-msg" id="finish-msg"></div>
+    <div class="finish-sub" id="finish-sub"></div>
+    <button class="finish-again" onclick="resetApp()">もういちど ▶</button>
+  </div>
+</div>
+
+<script>
+let selectedEvent = '', selectedMin = 0, totalSec = 0, remainSec = 0;
+let timerInterval = null, emojiAnim = null, paused = false;
+const emojis = ['🌸','🌈','⭐','🐥','🦄','🎀','🍭','🌻'];
+const finishEmojis = { 'おふろ':'🛁✨','ごはん':'🍚✨','ねる':'🌙💤','おきがえ':'👕✨','はみがき':'🦷✨','しゅっぱつ':'🚪🎉' };
+const customIcons = ['🎮','📚','🎨','🎵','🍎','🌙'];
+
+function selectEvent(btn) {
+  document.querySelectorAll('.event-btn').forEach(b => b.classList.remove('selected'));
+  btn.classList.add('selected');
+  selectedEvent = btn.dataset.label;
+  checkReady();
+}
+function addCustom() {
+  const val = document.getElementById('custom-event').value.trim();
+  if (!val) return;
+  const grid = document.getElementById('event-grid');
+  const btn = document.createElement('button');
+  btn.className = 'event-btn';
+  btn.dataset.label = val;
+  btn.onclick = function(){ selectEvent(this); };
+  btn.innerHTML = `<span class="event-icon">${customIcons[Math.floor(Math.random()*customIcons.length)]}</span><span class="event-label">${val}</span>`;
+  grid.appendChild(btn);
+  document.getElementById('custom-event').value = '';
+  selectEvent(btn);
+}
+function selectTime(btn) {
+  document.querySelectorAll('.time-btn').forEach(b => b.classList.remove('selected'));
+  btn.classList.add('selected');
+  selectedMin = parseInt(btn.dataset.min);
+  checkReady();
+}
+function checkReady() {
+  document.getElementById('start-btn').disabled = !(selectedEvent && selectedMin);
+}
+function startTimer() {
+  totalSec = selectedMin * 60;
+  remainSec = totalSec;
+  document.getElementById('setup-screen').style.display = 'none';
+  document.getElementById('timer-display').classList.add('active');
+  document.getElementById('timer-event-label').textContent = selectedEvent + ' までまってね！';
+  updateDisplay();
+  timerInterval = setInterval(tick, 1000);
+  animateEmoji();
+}
+function tick() {
+  if (paused) return;
+  remainSec--;
+  updateDisplay();
+  if (remainSec <= 0) { clearInterval(timerInterval); showFinish(); }
+}
+function updateDisplay() {
+  const m = Math.floor(remainSec / 60), s = remainSec % 60;
+  document.getElementById('timer-min').textContent = String(m).padStart(2,'0');
+  document.getElementById('timer-sec').textContent = String(s).padStart(2,'0');
+  const circ = 2 * Math.PI * 104;
+  document.getElementById('progress-ring').style.strokeDasharray = circ;
+  document.getElementById('progress-ring').style.strokeDashoffset = circ * (1 - remainSec / totalSec);
+  const idx = Math.min(Math.floor((1 - remainSec/totalSec) * emojis.length), emojis.length-1);
+  document.getElementById('timer-emoji').textContent = emojis[idx];
+}
+function animateEmoji() {
+  clearInterval(emojiAnim);
+  emojiAnim = setInterval(() => {
+    if (!paused) {
+      const el = document.getElementById('timer-emoji');
+      el.style.transform = 'scale(1.3)';
+      setTimeout(() => { el.style.transform = 'scale(1)'; }, 200);
+    }
+  }, 2000);
+}
+function togglePause() {
+  paused = !paused;
+  document.getElementById('pause-btn').textContent = paused ? '▶ つづける' : '⏸ とめる';
+}
+function stopTimer() {
+  clearInterval(timerInterval); clearInterval(emojiAnim); resetApp();
+}
+function showFinish() {
+  clearInterval(emojiAnim);
+  document.getElementById('timer-display').classList.remove('active');
+  document.getElementById('finish-display').classList.add('active');
+  document.getElementById('finish-emoji').textContent = finishEmojis[selectedEvent] || '🎉';
+  document.getElementById('finish-msg').textContent = selectedEvent + '、できたね！えらい！';
+  document.getElementById('finish-sub').textContent = selectedMin + 'ぷん、よくがんばりました！';
+}
+function resetApp() {
+  clearInterval(timerInterval); clearInterval(emojiAnim);
+  paused = false; selectedEvent = ''; selectedMin = 0;
+  document.querySelectorAll('.event-btn').forEach(b => b.classList.remove('selected'));
+  document.querySelectorAll('.time-btn').forEach(b => b.classList.remove('selected'));
+  document.getElementById('start-btn').disabled = true;
+  document.getElementById('timer-display').classList.remove('active');
+  document.getElementById('finish-display').classList.remove('active');
+  document.getElementById('setup-screen').style.display = '';
+}
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  const swCode = `
+    self.addEventListener('install', e => self.skipWaiting());
+    self.addEventListener('fetch', e => e.respondWith(fetch(e.request).catch(() => caches.match(e.request))));
+  `;
+  const blob = new Blob([swCode], {type: 'application/javascript'});
+  const swUrl = URL.createObjectURL(blob);
+  navigator.serviceWorker.register(swUrl);
+}
+</script>
+</body>
+</html>
